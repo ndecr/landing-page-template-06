@@ -2,7 +2,7 @@ import type { SalonSite } from "../types";
 
 export const salonSite: SalonSite = {
   brand: "Studio Parallèle",
-  address: "24 rue des Carmes · Rochefort",
+  address: "24 rue des Carmes · La Rochelle",
   booking: { title: "Prendre rendez-vous", bookingUrl: "", label: "Choisir un créneau", note: "Démo locale : branchez Cal.com, Calendly ou l’API de réservation avant livraison." },
   navigation: [{ label: "Prestations", href: "#prestations" }, { label: "L’approche", href: "#studio" }, { label: "Rendez-vous", href: "#rendez-vous" }],
   services: [
